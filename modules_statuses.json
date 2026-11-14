@@ -1,4 +1,6 @@
 {
     "Petani": true,
-    "Marketplace": true
+    "Marketplace": true,
+    "Komoditas": true,
+    "Panen": true
 }

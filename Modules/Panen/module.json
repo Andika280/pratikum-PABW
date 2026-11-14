@@ -1,0 +1,11 @@
+{
+    "name": "Panen",
+    "alias": "panen",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Panen\\Providers\\PanenServiceProvider"
+    ],
+    "files": []
+}

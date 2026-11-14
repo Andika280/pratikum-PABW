@@ -62,9 +62,10 @@ class User extends Authenticatable
     /**
      * Determine whether the user has the admin role.
      */
-    public function isAdmin(): bool
+   public function isAdmin(): bool
     {
-        return $this->role === UserRole::Admin;
+        $role = $this->role instanceof \BackedEnum ? $this->role->value : $this->role;
+        return $role === 'admin';
     }
 
     /**
